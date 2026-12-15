@@ -164,3 +164,8 @@ If you found this project useful, give the repo a **star** ⭐
 It helps more people discover gesture-based tech!
 
 ---
+
+
+## Practical setup and safety
+
+Run `python main.py` from the repository root after installing the dependencies listed above in an isolated environment. Grant webcam and desktop input permissions only when needed. Keep PyAutoGUI's fail-safe enabled and test gestures in a non-critical window; the application controls the actual desktop. No hosted deployment is required.
